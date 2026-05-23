@@ -1,0 +1,9 @@
+Crear tus propias herramientas con tecnologías abiertas como Node.js es clave porque te da control total.
+No dependes de que una gran empresa cambie las reglas del juego, te cobre de la nada o cierre la plataforma, dejando a la iniciativa
+ ciudadana en el aire. Al usar código abierto, la comunidad es dueña absoluta de sus datos y de su espacio digital.
+Además, Node.js es súper rápido, eficiente y se aprende más rápido porque usa JavaScript, el mismo lenguaje de las páginas web.
+Esto permite que los mismos jóvenes y vecinos colaboren, adapten la herramienta exactamente a lo que el barrio o la organización 
+necesita y la mejoren juntos. No tienes que adaptarte a un sistema genérico; el sistema se adapta a la realidad de tu comunidad.
+Por último, fomenta la autonomía tecnológica y el aprendizaje real. En lugar de ser solo consumidores de apps extranjeras,
+ los ciudadanos se vuelven creadores, lo que reduce costos drásticamente porque no pagas licencias caras. Esto une más a la
+  gente, genera orgullo local y demuestra que con organización y tecnología libre se pueden resolver problemas reales desde el territorio.

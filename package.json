@@ -1,0 +1,12 @@
+{
+	"name": "semana-4",
+	"version": "1.0.0",
+	"description": "Proyecto semana 4",
+	"main": "server.js",
+	"scripts": {
+		"start": "node server.js"
+	},
+	"dependencies": {
+		"express": "^5.2.1"
+	}
+}
